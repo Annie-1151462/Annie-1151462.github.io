@@ -4,6 +4,7 @@
 1. 先建立一個字元對應表 `mirror` 陣列，記錄每個字元鏡像後的樣子
 2. 用雙指標從字串頭尾往中間比對，
 ## 程式碼 :
+```
 #include <iostream>
 #include <string>
 using namespace std;
@@ -49,3 +50,4 @@ int main() {
   }
 return 0;
 }
+```
