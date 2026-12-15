@@ -1,1 +1,48 @@
+UVA 401 Palindromes
+// 解題思路 :
+// 程式碼 :
+#include <iostream>
+#include <string>
+using namespace std;
 
+void buildMirror(char mirror[]) {
+  for(int i = 0; i < 128; i++) {
+   mirror[i] = ' ';
+  }
+  mirror['A'] = 'A';mirror['E'] = '3';mirror['H'] = 'H';mirror['I'] = 'I';mirror['J'] = 'L';
+  mirror['L'] = 'J';mirror['M'] = 'M';mirror['O'] = 'O';mirror['S'] = '2';mirror['T'] = 'T';
+  mirror['U'] = 'U';mirror['V'] = 'V';mirror['W'] = 'W';mirror['X'] = 'X';mirror['Y'] = 'Y';
+  mirror['Z'] = '5';mirror['1'] = '1';mirror['2'] = 'S';mirror['3'] = 'E';mirror['5'] = 'Z';
+  mirror['8'] = '8';
+  }
+int main() {
+  char mirror[128];
+  buildMirror(mirror);
+  
+  string s;
+  while(cin >> s) {
+   bool isPalin = true;
+   bool isMirror = true;
+   
+   int l = 0; int r = s.length() - 1;
+   while(l < r) {
+    if(s[l] != s[r]){
+      isPalin = false;
+    }
+    if(mirror[s[l]] != s[r]) {
+      isMirror = false;
+    }
+    l++; r--;
+   }
+  if (!isPalin && !isMirror) {
+            cout << s << " -- is not a palindrome.\n\n";
+        } else if (isPalin && !isMirror) {
+            cout << s << " -- is a regular palindrome.\n\n";
+        } else if (!isPalin && isMirror) {
+            cout << s << " -- is a mirrored string.\n\n";
+        } else {
+            cout << s << " -- is a mirrored palindrome.\n\n";
+        }
+  }
+return 0;
+}
