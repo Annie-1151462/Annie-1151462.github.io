@@ -1,6 +1,9 @@
-UVA 401 Palindromes
-// 解題思路 :
-// 程式碼 :
+# UVA 401 - Palindromes
+## 解題思路 
+判斷字串是否迴文(Palindrome) 與鏡像字串
+1. 先建立一個字元對應表 `mirror` 陣列，記錄每個字元鏡像後的樣子
+2. 用雙指標從字串頭尾往中間比對，
+## 程式碼 :
 #include <iostream>
 #include <string>
 using namespace std;
