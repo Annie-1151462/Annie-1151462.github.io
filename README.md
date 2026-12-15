@@ -10,7 +10,7 @@ This is my personal portfolio and project showcase website built with GitHub Pag
 
 # 程式解題筆記
 ## UVA 題庫
-* [UVA_401]
+* [UVA_401](After-Class_Practices/String/UVA_401.md)
 * [UVA_484]
 * [UVA_10035]
 * [UVA_10815]
